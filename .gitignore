@@ -60,3 +60,4 @@ commit.md
 memory.md
 prompt.txt
 /src/generated/prisma
+.fallow
